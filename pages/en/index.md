@@ -10,16 +10,16 @@ translation_key: home
 <section>
   <h1>Digital humanities, history, journalism (& philosophy)</h1>
   <p>
-    I publish a research notebook, projects, publications, and video resources here.
+    I publish a research notebook and projects here.
     The website is a central hub connecting original writing, external articles, GitHub, and YouTube.
-    I am a first-year student in the Digital Humanities master's program at Ecole des Chartes,
+    I am a second-year student in the Digital Humanities master's program at the École des chartes,
     and I am currently working on a history of science thesis about Pasteurians and the Third Republic.
   </p>
   <p class="meta">
     The <a href="{{ '/en/research/' | relative_url }}">Research</a> section lets you run keyword searches across the site.
   </p>
   <p class="meta">
-    The <a href="{{ '/feed.xml' | relative_url }}">RSS</a> link in the footer lets you subscribe to new publications (blog posts, archived videos, and publications) in any RSS reader.
+    The <a href="{{ '/feed.xml' | relative_url }}">RSS</a> link in the footer lets you subscribe to new publications (notebook posts) in any RSS reader.
   </p>
 </section>
 

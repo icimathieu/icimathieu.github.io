@@ -23,9 +23,6 @@ collections:
   publications:
     output: true
     permalink: /publications/:name/
-  videos:
-    output: true
-    permalink: /videos/:name/
 
 defaults:
   - scope:
@@ -58,12 +55,6 @@ defaults:
     values:
       layout: publication
       comments: false
-  - scope:
-      path: ""
-      type: videos
-    values:
-      layout: video
-      comments: true
 
 plugins:
   - jekyll-seo-tag

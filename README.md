@@ -9,17 +9,17 @@ Site personnel académique (humanités numériques, histoire, enquêtes), publi�
 
 ## Fonctionnalités
 
-- Navigation: Archives, Blog, CV, Projets, Publications, Recherche, Vidéos.
+- Navigation: Archives, Carnet, CV, Projets, Recherche.
 - Recherche interne: fonctionnelle (index JSON + recherche côté navigateur).
-- Flux RSS unique: fonctionnel (blog + publications + vidéos).
+- Flux RSS unique: fonctionnel (carnet + publications).
 
 ## Flux RSS
 
-Le flux RSS unique permet de s'abonner aux mises à jour des vidéos, du blog et des publications.
+Le flux RSS unique permet de s'abonner aux mises à jour du carnet et des publications.
 
 Pour s'abonner aux nouvelles publications du site:
 
 1. Copier l'URL du flux unique: `https://icimathieu.github.io/feed.xml` ou cliquer sur le lien dans le footer du site.
 2. Ouvrir un lecteur RSS (par exemple Feedly, Inoreader, NetNewsWire).
 3. Ajouter une nouvelle source/abonnement et coller cette URL.
-4. Les nouveaux contenus (blog, publications, vidéos) apparaîtront automatiquement dans le lecteur.
+4. Les nouveaux contenus (carnet, publications) apparaîtront automatiquement dans le lecteur.

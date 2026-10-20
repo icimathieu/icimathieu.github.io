@@ -1,13 +1,13 @@
 ---
 title: "Stylométrie Bardella"
+description: "Jordan Bardella écrit-il ses livres ? Une enquête stylométrique, de l'oral à l'écrit."
 date: 2026-02-01
-last_update: 2026-02-26
-status: "en cours"
-progress: "50%"
-project_order: 5
+last_update: 2026-10-20
+status: "clos"
+progress: "Résultats non concluants."
+project_order: 4
 featured: false
 comments: true
-repo_url: "https://github.com/icimathieu/stylometrie_bardella_v1"
 categories: [projet]
 tags: [stylometrie, corpus, textometrie, bardella]
 lang: fr
@@ -16,13 +16,16 @@ translation_key: project-stylometrie-bardella
 
 ## Objectif
 
-Analyser les différences de style entre prises de parole orales transcrites et textes écrits chez Jordan Bardella. Étant donné les doutes soulevés sur le fait qu'il ait bien écrit les derniers livres qu'il signe...
+Comparer le style des prises de parole orales transcrites et des textes écrits de Jordan Bardella, au vu des doutes sur l'écriture des livres qu'il signe.
 
-## État actuel & Prochaines étapes
+## État actuel
 
-- Une première pipeline complète a été réalisée mais résultats contradictoires qui obligent à envisager une autre méthodologie.
-- Comparer avec d'autres corpus transcription-écrit. Corpus à constituer et nouvelle pipeline.
+- Une première pipeline (02/2026) donnait des résultats contradictoires.
+- Une seconde méthodologie (09/2026) calibre l'approche sur un corpus de contrôle : 13 auteurs, dont plusieurs cas de plumes avérées.
+- Déception : les résultats ne permettent de rien confirmer. Une plume ne laisse pas de trace stylométrique assez nette pour trancher la question.
 
 ## Journal de progression
 
-- **26/02/2026** : création de la page projet et annonce 2è pipeline.
+- **26/02/2026** : création de la page projet ; première pipeline.
+- **09/2026** : seconde pipeline terminée sur le corpus de contrôle.
+- **10/2026** : projet clos, résultats non concluants.

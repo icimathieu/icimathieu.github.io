@@ -3,7 +3,7 @@ layout: null
 permalink: /en/search.json
 ---
 [
-  {% assign all_docs = site.posts | concat: site.projects | concat: site.publications | concat: site.videos %}
+  {% assign all_docs = site.posts | concat: site.projects | concat: site.publications %}
   {% assign docs = all_docs | where: "lang", "en" %}
   {% for doc in docs %}
   {

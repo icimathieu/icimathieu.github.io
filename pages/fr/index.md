@@ -10,16 +10,16 @@ translation_key: home
 <section>
   <h1>Humanités numériques, histoire, journalisme (& philosophie)</h1>
   <p>
-    Je publie ici un carnet de recherche, des projets, des publications et des ressources vidéo.
+    Je publie ici un carnet de recherche et des projets.
     Le site sert de point central entre écrits natifs, articles externes, GitHub et YouTube.
-    Je suis élève en première année du master Humanités numériques de l'École des Chartes et
+    Je suis élève en deuxième année du master Humanités numériques de l'École des chartes et
     je mène un mémoire en histoire des sciences sur les pastoriens et la IIIe République.
   </p>
   <p class="meta">
     L'onglet <a href="{{ '/recherche/' | relative_url }}">Recherche</a> permet d'effectuer des recherches par mot-clé sur le site.
   </p>
   <p class="meta">
-    Le lien <a href="{{ '/feed.xml' | relative_url }}">RSS</a> dans le footer permet de s'abonner aux nouvelles publications (blog, archives vidéo et publications) dans un lecteur RSS.
+    Le lien <a href="{{ '/feed.xml' | relative_url }}">RSS</a> dans le footer permet de s'abonner aux nouvelles publications (billets du carnet) dans un lecteur RSS.
   </p>
 </section>
 

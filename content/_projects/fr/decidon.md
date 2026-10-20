@@ -1,9 +1,10 @@
 ---
 title: "DECIDON — NER sur débats parlementaires"
+description: "Stage de recherche (projet ANR DECIDON) : reconnaissance d'entités nommées dans les débats parlementaires de la IIIe République."
 date: 2026-05-01
-last_update: 2026-06-27
+last_update: 2026-10-20
 status: "en cours"
-progress: "Annotation et benchmark de modèles de NER."
+progress: "Système de NER retenu ; passage à l'échelle du corpus."
 project_order: 3
 featured: true
 comments: true
@@ -15,24 +16,22 @@ translation_key: project-decidon
 
 ## Objectif
 
-Stage de recherche (mai – décembre 2026) sur le projet ANR **DECIDON** (EPITA · ENC · EHESS). Le projet mène une étude computationnelle de la vie parlementaire (compte rendu in-extenso des débats parlementaires) sous la IIIe République (1870-1940) : circulation des problèmes publics entre presse et Parlement, et mécanismes de mise à l'agenda. Ma contribution porte sur la **reconnaissance d'entités nommées (NER)** (WP3) appliquée à des débats parlementaires numérisés et océrisés.
+Stage de recherche (mai – décembre 2026) sur le projet ANR [DECIDON](https://anr.fr/Projet-ANR-25-CE38-4063) (EPITA · ENC · EHESS), qui mène une étude computationnelle de la vie parlementaire sous la IIIe République (1870-1940) : circulation des problèmes publics entre presse et Parlement, mécanismes de mise à l'agenda. Ma contribution porte sur la **reconnaissance d'entités nommées (NER)** (WP3) dans les débats du *Journal officiel*.
 
-## Entités annotées
+## Fait
 
-Orateurs, fonctions, personnes mentionnées, titres de section, didascalies.
+- Guide et schéma d'annotation, coordination des annotations (Label Studio).
+- Benchmark de six familles d'approches (règles, spaCy, BERT, GLiNER, LLM, ensembles) ; un système par vote est retenu pour le déploiement.
+- Extraction de relations (fonction → personne).
+- OCR et structuration des tables nominatives du *Journal officiel* (1881-1939).
 
-## État actuel & Prochaines étapes
+## Prochaines étapes
 
-- Conception du guide et du schéma d'annotation, et coordination des annotations (Label Studio).
-- Corpus de vérité terrain annoté ; plusieurs pipelines de NER comparées (regex, spaCy-CNN, BERTs, GLiNER2, GLiNER-bi-V2, LLM). Aucun choix définitif pour l'instant.
-- Sources OCR : PERO OCR et un modèle de vision-langage (Chandra) en cours d'intégration.
-- Suite : passage à l'échelle sur le corpus puis détection d'évènements / entités géographiques.
-
-## Ressources
-
-- Dépôt initial public du projet : [decidon-ner](https://github.com/HueyNemud/decidon-ner).
+- Déploiement sur les débats 1881-1940.
+- Datathon Impresso@BnF avec l'équipe DECIDON (28-30/10/2026).
 
 ## Journal de progression
 
-- **05/2026** : début du stage ; conception du schéma d'annotation et reprise des annotations.
-- **06/2026** : benchmark de plusieurs approches de NER (règles, spaCy, BERT, GLiNER, LLM).
+- **05/2026** : début du stage ; schéma d'annotation.
+- **06-09/2026** : benchmark des approches de NER, rédaction d'un rapport technique.
+- **10/2026** : choix du système de déploiement ; tables nominatives.

@@ -12,7 +12,7 @@ permalink: /feed.xml
     <language>{{ site.lang | default: 'fr' }}</language>
     <lastBuildDate>{{ site.time | date_to_rfc822 }}</lastBuildDate>
 
-    {% assign docs = site.posts | concat: site.publications | concat: site.videos | sort: 'date' | reverse %}
+    {% assign docs = site.posts | concat: site.publications | sort: 'date' | reverse %}
     {% for doc in docs limit: 50 %}
     <item>
       <title>{{ doc.title | default: 'Sans titre' | xml_escape }}</title>

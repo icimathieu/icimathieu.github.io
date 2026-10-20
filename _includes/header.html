@@ -4,7 +4,7 @@
   {% assign counterpart = nil %}
 
   {% if page.translation_key %}
-    {% assign docs = site.pages | concat: site.posts | concat: site.projects | concat: site.publications | concat: site.videos | concat: site.archives %}
+    {% assign docs = site.pages | concat: site.posts | concat: site.projects | concat: site.publications | concat: site.archives %}
     {% assign same_key = docs | where: "translation_key", page.translation_key %}
     {% for item in same_key %}
       {% if item.lang != current_lang %}
@@ -23,17 +23,13 @@
       {% when "/blog/" %}{% assign switch_url = "/en/blog/" %}
       {% when "/cv/" %}{% assign switch_url = "/en/cv/" %}
       {% when "/projets/" %}{% assign switch_url = "/en/projects/" %}
-      {% when "/publications/" %}{% assign switch_url = "/en/publications/" %}
       {% when "/recherche/" %}{% assign switch_url = "/en/research/" %}
-      {% when "/videos/" %}{% assign switch_url = "/en/videos/" %}
       {% when "/en/" %}{% assign switch_url = "/" %}
       {% when "/en/archives/" %}{% assign switch_url = "/archives/" %}
       {% when "/en/blog/" %}{% assign switch_url = "/blog/" %}
       {% when "/en/cv/" %}{% assign switch_url = "/cv/" %}
       {% when "/en/projects/" %}{% assign switch_url = "/projets/" %}
-      {% when "/en/publications/" %}{% assign switch_url = "/publications/" %}
       {% when "/en/research/" %}{% assign switch_url = "/recherche/" %}
-      {% when "/en/videos/" %}{% assign switch_url = "/videos/" %}
     {% endcase %}
   {% endif %}
 
@@ -53,17 +49,13 @@
       <a href="{{ '/en/blog/' | relative_url }}">Blog</a>
       <a href="{{ '/en/cv/' | relative_url }}">CV</a>
       <a href="{{ '/en/projects/' | relative_url }}">Projects</a>
-      <a href="{{ '/en/publications/' | relative_url }}">Publications</a>
       <a href="{{ '/en/research/' | relative_url }}">Research</a>
-      <a href="{{ '/en/videos/' | relative_url }}">Videos</a>
       {% else %}
       <a href="{{ '/archives/' | relative_url }}">Archives</a>
       <a href="{{ '/blog/' | relative_url }}">Carnet</a>
       <a href="{{ '/cv/' | relative_url }}">CV</a>
       <a href="{{ '/projets/' | relative_url }}">Projets</a>
-      <a href="{{ '/publications/' | relative_url }}">Publications</a>
       <a href="{{ '/recherche/' | relative_url }}">Recherche</a>
-      <a href="{{ '/videos/' | relative_url }}">Vidéos</a>
       {% endif %}
     </nav>
     <nav class="lang-switch" aria-label="{% if current_lang == 'en' %}Language switch{% else %}Changement de langue{% endif %}">

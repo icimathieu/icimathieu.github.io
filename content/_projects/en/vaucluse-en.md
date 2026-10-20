@@ -1,15 +1,17 @@
 ---
-title: "Vaucluse"
+title: "Vaucluse postcards"
+description: "VLM pipeline to extract, clean, and georeference historical postcards, with an interactive map."
 date: 2026-01-01
-last_update: 2026-04-15
+last_update: 2026-10-20
 status: "available"
-progress: "Service offered to institutions."
+progress: "Map published by the Département; pipeline being generalized."
 project_order: 2
 featured: true
 comments: true
 repo_url: "https://github.com/icimathieu/vaucluse"
 repo_url_secondary : "https://github.com/icimathieu/cartes_portfolio"
-repo_url_third: "https://huggingface.co/spaces/icimathieu/cartes_portfolio"
+repo_url_third: "https://github.com/icimathieu/atelier_spatialisation_INHA"
+demo_url: "https://icimathieu-cartes-portfolio.hf.space/essayer"
 categories: [project]
 tags: [python, mapping, data, ocr, scraping, vlm, api, gpu]
 lang: en
@@ -19,20 +21,22 @@ permalink: /en/projects/vaucluse/
 
 ## Objective
 
-Build a reproducible pipeline to extract, clean, and georeference postcards.
+A reproducible pipeline to extract, clean, and georeference historical postcards: VLM-based OCR, metadata extraction, database querying via API as a safeguard, geocoding, interactive map. Started at the École des chartes hackathon (2026) with Mathias Garnier, Maxime Létoffé and Chahan Vidal-Gorène, continued with the CartaData junior enterprise.
 
-## Current state & Next steps
+## Done
 
-- Industrialized by querying paid external servers (billing based on the volume of data processed).
-- Workshop run as part of the [distam+ summer school](https://etudes-areales.cnrs.fr/programme-summer-school/), on slides described in French and Farsi #academicvalidation
-- Strengthen metadata cleaning with a database?
-- Offer the service to other archival collections (and get paid).
-- Consider additional sources?
-- Industrialize outreach.
+- Map published by the Département: [maps.vaucluse.fr](https://maps.vaucluse.fr/index.php/view/map?repository=archives&project=cartes_postales_vaucluse).
+- Round table with the archivists and IT department of the Archives de Vaucluse (Avignon, 16/02/2026).
+- [Portfolio and demo](https://huggingface.co/spaces/icimathieu/cartes_portfolio) on Hugging Face.
+- "Spatialization" workshop at the [distam+ summer school](https://etudes-areales.cnrs.fr/programme-summer-school/) (INHA, 19/06/2026): the workflow applied to the IFRI photographic collection (cards in Persian and Latin).
+
+## Next steps
+
+- Generalize the pipeline to other archival collections.
+- Presentation and demo at the ADEMEC day (02/12/2026).
 
 ## Progress log
 
-- **26/02/2026**: created the project page and rebuilt timeline history.
-- **15/04/2026**: the map for the Vaucluse archives is about to be published. [HuggingFace portfolio space](https://huggingface.co/spaces/icimathieu/cartes_portfolio) built. Offer put together for other archival collections. Benchmark done.
-- **05/2026**: first contacts with institutions. Considering (with Maxime) connecting to ongoing / in-development projects.
-- **06/2026**: organized a workshop day at the [distam+ summer school](https://etudes-areales.cnrs.fr/programme-summer-school/) "From Closure to Sharing: Exploring Research Data on the Heritage of Afghanistan and Neighbouring Territories". Produced teaching notebooks and deployed our workflow on the IFRI corpus.
+- **02/2026**: round table at the Archives de Vaucluse.
+- **04/2026**: benchmark; Hugging Face portfolio.
+- **06/2026**: distam+ summer school workshop (INHA, Campus Condorcet).
