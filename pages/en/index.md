@@ -16,12 +16,26 @@ translation_key: home
     and I am currently working on a history of science thesis about Pasteurians and the Third Republic.
   </p>
   <p class="meta">
-    The <a href="{{ '/en/research/' | relative_url }}">Research</a> section lets you run keyword searches across the site.
-  </p>
-  <p class="meta">
     The <a href="{{ '/feed.xml' | relative_url }}">RSS</a> link in the footer lets you subscribe to new publications (notebook posts) in any RSS reader.
   </p>
 </section>
+
+<section>
+  <h2>Search</h2>
+  <input class="search-box" type="search" placeholder="e.g. digital humanities" aria-label="Search titles, content, tags, and categories" data-search-input>
+  <div class="search-results" data-search-results></div>
+</section>
+
+<script>
+  window.__SEARCH_INDEX_URL = "{{ '/en/search.json' | relative_url }}";
+  window.__SEARCH_TEXTS = {
+    indexUnavailable: "Search index unavailable.",
+    noResults: "No results.",
+    minChars: "",
+    fallbackType: "content"
+  };
+</script>
+<script src="{{ '/assets/js/search.js' | relative_url }}"></script>
 
 <section>
   <h2>Latest Posts</h2>

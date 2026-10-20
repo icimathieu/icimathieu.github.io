@@ -88,7 +88,7 @@
   input.addEventListener("input", function () {
     const query = input.value.trim();
     if (query.length < 2) {
-      resultsRoot.innerHTML = `<p>${texts.minChars}</p>`;
+      resultsRoot.innerHTML = texts.minChars ? `<p>${texts.minChars}</p>` : "";
       return;
     }
 

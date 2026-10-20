@@ -9,7 +9,7 @@ Site personnel académique (humanités numériques, histoire, enquêtes), publi�
 
 ## Fonctionnalités
 
-- Navigation: Archives, Carnet, CV, Projets, Recherche.
+- Navigation: Archives, Carnet, CV, Projets (recherche intégrée à l'accueil).
 - Recherche interne: fonctionnelle (index JSON + recherche côté navigateur).
 - Flux RSS unique: fonctionnel (carnet + publications).
 

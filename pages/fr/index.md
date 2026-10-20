@@ -16,12 +16,26 @@ translation_key: home
     je mène un mémoire en histoire des sciences sur les pastoriens et la IIIe République.
   </p>
   <p class="meta">
-    L'onglet <a href="{{ '/recherche/' | relative_url }}">Recherche</a> permet d'effectuer des recherches par mot-clé sur le site.
-  </p>
-  <p class="meta">
     Le lien <a href="{{ '/feed.xml' | relative_url }}">RSS</a> dans le footer permet de s'abonner aux nouvelles publications (billets du carnet) dans un lecteur RSS.
   </p>
 </section>
+
+<section>
+  <h2>Rechercher</h2>
+  <input class="search-box" type="search" placeholder="Ex : humanités numériques" aria-label="Rechercher dans les titres, contenus, tags et catégories" data-search-input>
+  <div class="search-results" data-search-results></div>
+</section>
+
+<script>
+  window.__SEARCH_INDEX_URL = "{{ '/search.json' | relative_url }}";
+  window.__SEARCH_TEXTS = {
+    indexUnavailable: "Index de recherche indisponible.",
+    noResults: "Aucun résultat.",
+    minChars: "",
+    fallbackType: "contenu"
+  };
+</script>
+<script src="{{ '/assets/js/search.js' | relative_url }}"></script>
 
 <section>
   <h2>Derniers articles</h2>
