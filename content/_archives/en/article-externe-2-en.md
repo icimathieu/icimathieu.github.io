@@ -7,4 +7,5 @@ comments: false
 lang: en
 translation_key: archive-article-2
 permalink: /en/archives/external-article-2/
+wayback_url: https://web.archive.org/web/20251210175130/https://louvreuse-magazine.fr/starve-the-beast-la-strategie-du-gouvernement/
 ---

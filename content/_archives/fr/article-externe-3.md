@@ -6,4 +6,5 @@ external_url: https://louvreuse-magazine.fr/les-televangelistes-americaines-reno
 comments: false
 lang: fr
 translation_key: archive-article-3
+wayback_url: https://web.archive.org/web/20251210170215/https://louvreuse-magazine.fr/les-televangelistes-americaines-renouent-lalliance-republicaine/
 ---

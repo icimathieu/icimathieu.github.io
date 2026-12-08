@@ -1,0 +1,48 @@
+/* Thème giscus aux couleurs du site (cf. main.css) : base « light » de giscus + surcharges.
+   Chargé par _includes/comments.html via data-theme (URL absolue, CORS requis). */
+@import url("https://giscus.app/themes/light.css");
+
+main {
+  --color-fg-default: #1f2430;
+  --color-fg-muted: #596273;
+  --color-fg-subtle: #596273;
+  --color-canvas-default: #ffffff;
+  --color-canvas-overlay: #ffffff;
+  --color-canvas-inset: #fcfcfb;
+  --color-canvas-subtle: #f6f7f9;
+  --color-border-default: #d9dee7;
+  --color-border-muted: #e6e9ef;
+  --color-accent-fg: #0f4c81;
+  --color-accent-emphasis: #0f4c81;
+  --color-accent-muted: #0f4c8166;
+  --color-accent-subtle: #e8f0f8;
+  --color-btn-primary-text: #ffffff;
+  --color-btn-primary-bg: #0f4c81;
+  --color-btn-primary-border: #0f4c81;
+  --color-btn-primary-hover-bg: #0b3a63;
+  --color-btn-primary-hover-border: #0b3a63;
+  --color-btn-primary-selected-bg: #0b3a63;
+  --color-btn-primary-disabled-text: #ffffffcc;
+  --color-btn-primary-disabled-bg: #7d9dbb;
+  --color-btn-primary-disabled-border: #7d9dbb;
+  --color-social-reaction-bg-hover: #eef2f7;
+  --color-social-reaction-bg-reacted-hover: #dbe6f2;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+main .gsc-comments > .gsc-header,
+main .gsc-comment-box,
+main .gsc-comment {
+  border-radius: 8px;
+}
+
+main .gsc-comment-box-textarea,
+main .gsc-comment-box-preview {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+main .gsc-left-header,
+main .gsc-header h4 {
+  color: var(--color-fg-muted);
+  font-weight: 600;
+}

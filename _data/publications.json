@@ -1,0 +1,114 @@
+{
+  "publications": [
+    {
+      "title": "DECIDON : Guide d’annotation pour la reconnaissance d’entités nommées et de relations dans les comptes rendus in- extenso des débats parlementaires du Journal officiel de la République Française de la IIIe République",
+      "authors": [
+        "Carmen Brando",
+        "Joseph Chazalon",
+        "Bertrand Duménieu",
+        "Marie Puren",
+        "Mathieu Rivière"
+      ],
+      "date": "2026-11-30",
+      "type": "OTHER",
+      "type_fr": "Autre publication",
+      "type_en": "Other publication",
+      "venue": null,
+      "doi": "10.5281/zenodo.24469033",
+      "hal_id": "hal-05888275",
+      "url": "https://hal.science/hal-05888275v1",
+      "sources": [
+        "HAL"
+      ],
+      "year": "2026"
+    },
+    {
+      "title": "DECIDON : rapport technique d'évaluation des modèles et stratégies NER",
+      "authors": [
+        "Bertrand Duménieu",
+        "Carmen Brando",
+        "Mathieu Rivière"
+      ],
+      "date": "2026-11-30",
+      "type": "REPORT",
+      "type_fr": "Rapport",
+      "type_en": "Report",
+      "venue": null,
+      "doi": null,
+      "hal_id": "hal-05888307",
+      "url": "https://hal.science/hal-05888307v1",
+      "sources": [
+        "HAL"
+      ],
+      "year": "2026"
+    }
+  ],
+  "datasets": [
+    {
+      "title": "LEGO2HERO v4",
+      "authors": [],
+      "date": "2026-11-27",
+      "type": "dataset",
+      "type_fr": "Jeu de données",
+      "type_en": "Dataset",
+      "venue": "Hugging Face",
+      "doi": null,
+      "hal_id": null,
+      "url": "https://huggingface.co/datasets/icimathieu/lego2hero-v4",
+      "sources": [
+        "Hugging Face"
+      ],
+      "repo_id": "icimathieu/lego2hero-v4",
+      "license": "cc-by-nc-4.0",
+      "tasks": [
+        "image-segmentation",
+        "graph-ml"
+      ],
+      "gated": false,
+      "updated": "2026-11-28",
+      "year": "2026"
+    },
+    {
+      "title": "WP3.1 Name and subject indexes of the Journal Officiel of the French Third Republic",
+      "authors": [
+        "Bertrand Duménieu",
+        "Mathieu Rivière",
+        "Marie Puren"
+      ],
+      "date": "2026-11-23",
+      "type": "dataset",
+      "type_fr": "Jeu de données",
+      "type_en": "Dataset",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24469914",
+      "hal_id": null,
+      "url": "https://zenodo.org/records/24469914",
+      "sources": [
+        "Zenodo"
+      ],
+      "year": "2026"
+    },
+    {
+      "title": "cartes-benchmark-vaucluse",
+      "authors": [],
+      "date": "2026-09-19",
+      "type": "dataset",
+      "type_fr": "Jeu de données",
+      "type_en": "Dataset",
+      "venue": "Hugging Face",
+      "doi": null,
+      "hal_id": null,
+      "url": "https://huggingface.co/datasets/icimathieu/cartes-benchmark-vaucluse",
+      "sources": [
+        "Hugging Face"
+      ],
+      "repo_id": "icimathieu/cartes-benchmark-vaucluse",
+      "license": null,
+      "tasks": [],
+      "gated": true,
+      "updated": "2026-11-27",
+      "year": "2026"
+    }
+  ],
+  "models": []
+}

@@ -1,0 +1,29 @@
+{%- assign item = include.item -%}
+<li class="card pub">
+  <p class="pub-kicker">
+    <span class="pub-type">{% if include.en %}{{ item.type_en }}{% else %}{{ item.type_fr }}{% endif %}</span>
+    {%- if item.date %} · <time datetime="{{ item.date }}">{% if item.date.size == 10 %}{{ item.date | date: "%d/%m/%Y" }}{% elsif item.date.size == 7 %}{{ item.date | slice: 5, 2 }}/{{ item.date | slice: 0, 4 }}{% else %}{{ item.date }}{% endif %}</time>{% endif %}
+    {%- if item.venue %} · {{ item.venue }}{% endif %}
+  </p>
+  <p class="pub-title">{% if item.url %}<a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</p>
+  {% if item.authors and item.authors.size > 0 %}
+  <p class="pub-authors">{{ item.authors | join: ", " | replace: "Mathieu Rivière", "<strong>Mathieu Rivière</strong>" }}</p>
+  {% endif %}
+  {%- assign has_tags = false -%}
+  {%- if item.license or item.gated -%}{%- assign has_tags = true -%}{%- endif -%}
+  {%- if item.tasks and item.tasks.size > 0 -%}{%- assign has_tags = true -%}{%- endif %}
+  {% if has_tags %}
+  <p class="pub-tags">
+    {% for t in item.tasks %}<span class="tag">{{ t }}</span>{% endfor %}
+    {% if item.license %}<span class="tag">{{ item.license | upcase }}</span>{% endif %}
+    {% if item.gated %}<span class="tag">{% if include.en %}access on request{% else %}accès sur demande{% endif %}</span>{% endif %}
+  </p>
+  {% endif %}
+  {% if item.hal_id or item.doi or item.repo_id %}
+  <p class="pub-links">
+    {% if item.hal_id %}<a href="https://hal.science/{{ item.hal_id }}" target="_blank" rel="noopener">HAL{% unless include.en %}&nbsp;{% endunless %}: {{ item.hal_id }}</a>{% endif %}
+    {% if item.doi %}<a href="https://doi.org/{{ item.doi }}" target="_blank" rel="noopener">DOI{% unless include.en %}&nbsp;{% endunless %}: {{ item.doi }}</a>{% endif %}
+    {% if item.repo_id %}<a href="{{ item.url }}" target="_blank" rel="noopener">🤗 {{ item.repo_id }}</a>{% endif %}
+  </p>
+  {% endif %}
+</li>

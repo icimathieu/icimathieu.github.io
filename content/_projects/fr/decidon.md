@@ -2,9 +2,9 @@
 title: "DECIDON — NER sur débats parlementaires"
 description: "Stage de recherche (projet ANR DECIDON) : reconnaissance d'entités nommées dans les débats parlementaires de la IIIe République."
 date: 2026-05-01
-last_update: 2026-10-20
-status: "en cours"
-progress: "Système de NER retenu ; passage à l'échelle du corpus."
+last_update: 2026-12-08
+status: "clos"
+progress: "Stage terminé ; rapports publiés sur HAL, livrables du projet publiés au fil de l'eau."
 project_order: 3
 featured: true
 comments: true
@@ -24,14 +24,20 @@ Stage de recherche (mai – décembre 2026) sur le projet ANR [DECIDON](https://
 - Benchmark de six familles d'approches (règles, spaCy, BERT, GLiNER, LLM, ensembles) ; un système par vote est retenu pour le déploiement.
 - Extraction de relations (fonction → personne).
 - OCR et structuration des tables nominatives du *Journal officiel* (1881-1939).
+- Datathon Impresso@BnF avec l'équipe DECIDON (28-30/10/2026) : NER sur la presse de 1894.
 
-## Prochaines étapes
+## Livrables
 
-- Déploiement sur les débats 1881-1940.
-- Datathon Impresso@BnF avec l'équipe DECIDON (28-30/10/2026).
+Tous les livrables et le code ne sont pas encore publics ; ce qui l'est déjà :
+
+- Deux rapports sur HAL : [guide d'annotation](https://hal.science/hal-05888275) et [rapport technique d'évaluation des modèles et stratégies NER](https://hal.science/hal-05888307).
+- Jeux de données et modèles : voir la page [Publications](/publications/), mise à jour automatiquement.
+- Pour l'ensemble du projet DECIDON : [GitHub](https://github.com/DECIDON) · [Hugging Face](https://huggingface.co/DECIDON) · [Zenodo](https://zenodo.org/communities/anr-25-ce38-4063-01/) · [page ANR](https://anr.fr/Projet-ANR-25-CE38-4063).
 
 ## Journal de progression
 
 - **05/2026** : début du stage ; schéma d'annotation.
 - **06-09/2026** : benchmark des approches de NER, rédaction d'un rapport technique.
-- **10/2026** : choix du système de déploiement ; tables nominatives.
+- **10/2026** : choix du système de déploiement ; tables nominatives ; datathon Impresso@BnF.
+- **11/2026** : guide d'annotation et rapport technique publiés sur HAL.
+- **12/2026** : fin du stage.

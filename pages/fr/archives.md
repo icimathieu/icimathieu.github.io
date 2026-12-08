@@ -19,8 +19,8 @@ translation_key: archives
 <ul class="card-list">
   {% for item in archived_articles %}
   <li class="card">
-    <a href="{{ item.external_url }}" target="_blank" rel="noopener"><strong>{{ item.title }}</strong></a>
-    <p class="meta">{{ item.date | date: "%d/%m/%Y" }}</p>
+    <a href="{{ item.wayback_url | default: item.external_url }}" target="_blank" rel="noopener"><strong>{{ item.title }}</strong></a>
+    <p class="meta">{{ item.date | date: "%d/%m/%Y" }}{% if item.wayback_url %} · copie archivée (Wayback Machine) · <a href="{{ item.external_url }}" target="_blank" rel="noopener nofollow">site d'origine</a>{% endif %}</p>
   </li>
   {% endfor %}
 </ul>

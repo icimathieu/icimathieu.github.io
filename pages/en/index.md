@@ -12,11 +12,8 @@ translation_key: home
   <p>
     I publish a research notebook and projects here.
     The website is a central hub connecting original writing, external articles, GitHub, and YouTube.
-    I am a second-year student in the Digital Humanities master's program at the École des chartes,
+    I am a second-year student in the Digital Humanities master's program at the École nationale des chartes,
     and I am currently working on a history of science thesis about Pasteurians and the Third Republic.
-  </p>
-  <p class="meta">
-    The <a href="{{ '/feed.xml' | relative_url }}">RSS</a> link in the footer lets you subscribe to new publications (notebook posts) in any RSS reader.
   </p>
 </section>
 

@@ -12,11 +12,8 @@ translation_key: home
   <p>
     Je publie ici un carnet de recherche et des projets.
     Le site sert de point central entre écrits natifs, articles externes, GitHub et YouTube.
-    Je suis élève en deuxième année du master Humanités numériques de l'École des chartes et
+    Je suis élève en deuxième année du master Humanités numériques de l'École nationale des chartes et
     je mène un mémoire en histoire des sciences sur les pastoriens et la IIIe République.
-  </p>
-  <p class="meta">
-    Le lien <a href="{{ '/feed.xml' | relative_url }}">RSS</a> dans le footer permet de s'abonner aux nouvelles publications (billets du carnet) dans un lecteur RSS.
   </p>
 </section>
 

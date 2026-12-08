@@ -4,6 +4,10 @@ on:
   push:
     branches: ["main"]
   workflow_dispatch:
+  # Rebuild hebdomadaire, nuit de samedi à dimanche (dimanche 4 h UTC, comme les
+  # reboots de la flotte) : reprend CV, publications et données mis à jour sans push.
+  schedule:
+    - cron: "0 4 * * 0"
 
 permissions:
   contents: read
@@ -28,7 +32,13 @@ jobs:
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v6
+      - name: Fetch CV (icimathieu/CV) and publications (HAL, ORCID, Zenodo, Hugging Face)
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/fetch_external.py
       - name: Build with Jekyll
+        env:
+          JEKYLL_ENV: production
         run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5

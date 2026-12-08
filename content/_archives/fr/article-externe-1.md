@@ -6,4 +6,5 @@ external_url: https://louvreuse-magazine.fr/decrier-jean-paul-sartre-est-il-just
 comments: false
 lang: fr
 translation_key: archive-article-1
+wayback_url: https://web.archive.org/web/20251119081050/https://louvreuse-magazine.fr/decrier-jean-paul-sartre-est-il-justifiable/
 ---

@@ -8,3 +8,13 @@ DEV.md
 CLAUDE.md
 assets/images/28954609_2112424842303150_541351748698741654_o-1-768x576.jpg
 .gitignore
+
+# Générés au build par scripts/fetch_external.py (source : github.com/icimathieu/CV)
+assets/docs/cv_*.pdf
+_includes/cv/
+_data/cv.json
+# Brouillons : restent en local
+content/_drafts/
+Gemfile.lock
+_sauvegardes/
+__pycache__/

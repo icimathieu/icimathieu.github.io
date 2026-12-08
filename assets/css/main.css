@@ -177,6 +177,89 @@ h1 {
   border-bottom: 1px solid var(--line);
 }
 
+/* ---- Publications & données (_includes/publication-item.html) ---- */
+.pub p {
+  margin: 0;
+}
+
+.pub-kicker {
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.pub-type {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.pub-title {
+  margin: 0.2rem 0 0.35rem !important;
+  font-size: 1.08rem;
+  line-height: 1.4;
+}
+
+.pub-authors,
+.pub-links,
+.pub-sources {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.pub-authors strong {
+  color: var(--text);
+}
+
+.pub-links {
+  margin-top: 0.35rem !important;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 1rem;
+}
+
+.pub-tags {
+  margin-top: 0.4rem !important;
+}
+
+.tag {
+  display: inline-block;
+  margin: 0 0.35rem 0.25rem 0;
+  padding: 0.05rem 0.5rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.78rem;
+  color: var(--muted);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.pub-sources {
+  margin-top: 2rem;
+}
+
+/* ---- CV (généré depuis cv.tex, _includes/cv/) ---- */
+.cv-contacts,
+.cv-links {
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
+.cv-download .meta {
+  margin-left: 0.6rem;
+  font-size: 0.9rem;
+}
+
+/* ---- Commentaires (giscus) ---- */
+.comments {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.comments .giscus {
+  margin-top: 1rem;
+}
+
 @media (max-width: 640px) {
   body::before {
     height: 120px;

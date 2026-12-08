@@ -60,15 +60,22 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
 
+# Commentaires via giscus (GitHub Discussions du dépôt du site).
+# Catégorie "Announcements" : seuls le propriétaire et giscus y créent des fils.
 giscus:
-  repo: ""
-  repo_id: ""
-  category: "Commentaires"
-  category_id: ""
+  repo: "icimathieu/icimathieu.github.io"
+  repo_id: "R_kgDORYxo0g"
+  category: "Announcements"
+  category_id: "DIC_kwDORYxo0s4DM9Ko"
   mapping: "pathname"
 
 exclude:
   - README.md
+  - CLAUDE.md
+  - DEV.md
+  - Gemfile
+  - Gemfile.lock
+  - scripts
   - vendor
   - vendor/
   - vendor/*

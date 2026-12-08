@@ -23,11 +23,13 @@
       {% when "/blog/" %}{% assign switch_url = "/en/blog/" %}
       {% when "/cv/" %}{% assign switch_url = "/en/cv/" %}
       {% when "/projets/" %}{% assign switch_url = "/en/projects/" %}
+      {% when "/publications/" %}{% assign switch_url = "/en/publications/" %}
       {% when "/en/" %}{% assign switch_url = "/" %}
       {% when "/en/archives/" %}{% assign switch_url = "/archives/" %}
       {% when "/en/blog/" %}{% assign switch_url = "/blog/" %}
       {% when "/en/cv/" %}{% assign switch_url = "/cv/" %}
       {% when "/en/projects/" %}{% assign switch_url = "/projets/" %}
+      {% when "/en/publications/" %}{% assign switch_url = "/publications/" %}
     {% endcase %}
   {% endif %}
 
@@ -47,11 +49,13 @@
       <a href="{{ '/en/blog/' | relative_url }}">Blog</a>
       <a href="{{ '/en/cv/' | relative_url }}">CV</a>
       <a href="{{ '/en/projects/' | relative_url }}">Projects</a>
+      <a href="{{ '/en/publications/' | relative_url }}">Publications</a>
       {% else %}
       <a href="{{ '/archives/' | relative_url }}">Archives</a>
       <a href="{{ '/blog/' | relative_url }}">Carnet</a>
       <a href="{{ '/cv/' | relative_url }}">CV</a>
       <a href="{{ '/projets/' | relative_url }}">Projets</a>
+      <a href="{{ '/publications/' | relative_url }}">Publications</a>
       {% endif %}
     </nav>
     <nav class="lang-switch" aria-label="{% if current_lang == 'en' %}Language switch{% else %}Changement de langue{% endif %}">
